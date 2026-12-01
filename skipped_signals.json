@@ -1,29 +1,5 @@
 [
   {
-    "datetime": "2026-07-09T14:03:26.104858",
-    "date": "2026-07-09",
-    "time": "14:03",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 11.5 < 22",
-    "conditions": {
-      "adx": 11.5
-    },
-    "mode": "live"
-  },
-  {
-    "datetime": "2026-07-09T14:04:39.922687",
-    "date": "2026-07-09",
-    "time": "14:04",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 11.6 < 22",
-    "conditions": {
-      "adx": 11.6
-    },
-    "mode": "live"
-  },
-  {
     "datetime": "2026-07-09T14:05:53.781662",
     "date": "2026-07-09",
     "time": "14:05",
@@ -3183,6 +3159,61 @@
       "target": 25318.4,
       "rr": 4.0,
       "signal_reason": "ORB SELL: Break below opening range low(25804), SL at range high"
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-01T09:56:02.027516",
+    "date": "2026-12-01",
+    "time": "09:56",
+    "strategy": "DBY",
+    "direction": "BUY",
+    "skip_reason": "learned_filter",
+    "reason": "Learned filter: No trading on Tuesdays (historical WR too low \u2014 added by pattern analysis)",
+    "conditions": {
+      "signal": true,
+      "direction": "BUY",
+      "entry_price": 25978.4,
+      "sl": 25956.85,
+      "target": 26017.19,
+      "rr": 1.8,
+      "reason": "DBY BUY: Price(25978) broke 2-day high(25972), RR=1:1.8",
+      "conditions": {
+        "price": 25978.4,
+        "prev2_high": 25971.55,
+        "prev2_low": 25607.2,
+        "is_definitive": "True"
+      }
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-01T10:00:02.814999",
+    "date": "2026-12-01",
+    "time": "10:00",
+    "strategy": "NTS",
+    "direction": "BUY",
+    "skip_reason": "learned_filter",
+    "reason": "Learned filter: No trading on Tuesdays (historical WR too low \u2014 added by pattern analysis)",
+    "conditions": {
+      "signal": true,
+      "direction": "BUY",
+      "entry_price": 25995.25,
+      "sl": 25951.74,
+      "target": 26073.57,
+      "rr": 1.8,
+      "reason": "NTS BUY: Price(25995) > EMA200(25850), ST=Green, ADX=38.9, RR=1:1.80",
+      "conditions": {
+        "price": 25995.25,
+        "ema200": 25849.7,
+        "price_above_ema": true,
+        "adx": 38.86,
+        "adx_strong": true,
+        "supertrend_bullish": true,
+        "is_definitive_candle": "True",
+        "is_bullish_candle": "True",
+        "time": "10:00"
+      }
     },
     "mode": "live"
   }
