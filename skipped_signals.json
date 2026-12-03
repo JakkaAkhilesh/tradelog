@@ -1,17 +1,5 @@
 [
   {
-    "datetime": "2026-07-09T14:07:07.584167",
-    "date": "2026-07-09",
-    "time": "14:07",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 11.0 < 22",
-    "conditions": {
-      "adx": 11.0
-    },
-    "mode": "live"
-  },
-  {
     "datetime": "2026-07-09T14:08:22.064306",
     "date": "2026-07-09",
     "time": "14:08",
@@ -3224,5 +3212,25 @@
     },
     "mode": "live",
     "compression_pct": 86
+  },
+  {
+    "datetime": "2026-12-03T09:40:14.257342",
+    "date": "2026-12-03",
+    "time": "09:40",
+    "strategy": "ORB",
+    "direction": "SELL",
+    "skip_reason": "extreme_compression",
+    "reason": "SL compressed 78% from original. Strategy needs 102.7 pts but budget allows only 23.1 pts. Trade logic invalidated \u2014 skipping.",
+    "conditions": {
+      "sl_pts": 102.7,
+      "risk_inr": 6672,
+      "entry_price": 25717.35,
+      "sl": 25820.0,
+      "target": 25306.75,
+      "rr": 4.0,
+      "signal_reason": "ORB SELL: Break below opening range low(25723), SL at range high"
+    },
+    "mode": "live",
+    "compression_pct": 78
   }
 ]
