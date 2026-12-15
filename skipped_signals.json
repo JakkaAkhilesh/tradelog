@@ -1,41 +1,5 @@
 [
   {
-    "datetime": "2026-07-10T13:49:24.122167",
-    "date": "2026-07-10",
-    "time": "13:49",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 15.7 < 22",
-    "conditions": {
-      "adx": 15.7
-    },
-    "mode": "live"
-  },
-  {
-    "datetime": "2026-07-10T13:51:42.962052",
-    "date": "2026-07-10",
-    "time": "13:51",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 15.6 < 22",
-    "conditions": {
-      "adx": 15.6
-    },
-    "mode": "live"
-  },
-  {
-    "datetime": "2026-07-10T14:02:06.094399",
-    "date": "2026-07-10",
-    "time": "14:02",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 14.9 < 22",
-    "conditions": {
-      "adx": 14.9
-    },
-    "mode": "live"
-  },
-  {
     "datetime": "2026-07-10T14:03:30.632581",
     "date": "2026-07-10",
     "time": "14:03",
@@ -3290,5 +3254,82 @@
     },
     "mode": "live",
     "compression_pct": 86
+  },
+  {
+    "datetime": "2026-12-15T09:21:02.090707",
+    "date": "2026-12-15",
+    "time": "09:21",
+    "strategy": "DBY",
+    "direction": "BUY",
+    "skip_reason": "learned_filter",
+    "reason": "Learned filter: No trading on Tuesdays (historical WR too low \u2014 added by pattern analysis)",
+    "conditions": {
+      "signal": true,
+      "direction": "BUY",
+      "entry_price": 26018.6,
+      "sl": 25975.79,
+      "target": 26095.66,
+      "rr": 1.8,
+      "reason": "DBY BUY: Price(26019) broke 2-day high(25989), RR=1:1.8",
+      "conditions": {
+        "price": 26018.6,
+        "prev2_high": 25989.15,
+        "prev2_low": 25590.35,
+        "is_definitive": "True"
+      }
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-15T09:26:03.039778",
+    "date": "2026-12-15",
+    "time": "09:26",
+    "strategy": "GAP",
+    "direction": "SELL",
+    "skip_reason": "learned_filter",
+    "reason": "Learned filter: No trading on Tuesdays (historical WR too low \u2014 added by pattern analysis)",
+    "conditions": {
+      "signal": true,
+      "direction": "SELL",
+      "entry_price": 25973.95,
+      "sl": 26003.78,
+      "target": 25884.46,
+      "rr": 3.0,
+      "reason": "GAP SELL 1H: Gap+0.51% broke below 1st candle. SL=26003.78 Tgt=25884.46 RR=1:3",
+      "conditions": {
+        "pdc": 25885.85,
+        "today_open": 26017.2,
+        "gap_pct": 0.51,
+        "gap_direction": "UP",
+        "current_price": 25973.95,
+        "pdc_dist_pct": 0.34
+      }
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-15T09:31:04.186790",
+    "date": "2026-12-15",
+    "time": "09:31",
+    "strategy": "ORB",
+    "direction": "SELL",
+    "skip_reason": "learned_filter",
+    "reason": "Learned filter: No trading on Tuesdays (historical WR too low \u2014 added by pattern analysis)",
+    "conditions": {
+      "signal": true,
+      "direction": "SELL",
+      "entry_price": 25945.4,
+      "sl": 26050.2,
+      "target": 25526.2,
+      "rr": 4.0,
+      "reason": "ORB SELL: Break below opening range low(25948), SL at range high",
+      "conditions": {
+        "price": 25945.4,
+        "range_high": 26050.2,
+        "range_low": 25948.45,
+        "time": "09:31"
+      }
+    },
+    "mode": "live"
   }
 ]
