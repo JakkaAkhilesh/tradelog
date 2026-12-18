@@ -1,53 +1,5 @@
 [
   {
-    "datetime": "2026-07-10T14:03:30.632581",
-    "date": "2026-07-10",
-    "time": "14:03",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 14.6 < 22",
-    "conditions": {
-      "adx": 14.6
-    },
-    "mode": "live"
-  },
-  {
-    "datetime": "2026-07-10T14:04:52.123043",
-    "date": "2026-07-10",
-    "time": "14:04",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 14.6 < 22",
-    "conditions": {
-      "adx": 14.6
-    },
-    "mode": "live"
-  },
-  {
-    "datetime": "2026-07-10T14:06:07.501538",
-    "date": "2026-07-10",
-    "time": "14:06",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 13.8 < 22",
-    "conditions": {
-      "adx": 13.8
-    },
-    "mode": "live"
-  },
-  {
-    "datetime": "2026-07-10T14:07:38.751405",
-    "date": "2026-07-10",
-    "time": "14:07",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 13.8 < 22",
-    "conditions": {
-      "adx": 13.8
-    },
-    "mode": "live"
-  },
-  {
     "datetime": "2026-07-10T14:09:01.615965",
     "date": "2026-07-10",
     "time": "14:09",
@@ -3329,6 +3281,78 @@
         "range_low": 25948.45,
         "time": "09:31"
       }
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-18T09:16:50.746789",
+    "date": "2026-12-18",
+    "time": "09:16",
+    "strategy": "DBY",
+    "direction": "SELL",
+    "skip_reason": "adx_too_low",
+    "reason": "ADX 11.5 < 22",
+    "conditions": {
+      "adx": 11.5,
+      "entry_price": 25594.05,
+      "sl": 25612.24,
+      "target": 25561.31,
+      "rr": 1.8,
+      "signal_reason": "DBY SELL: Price(25594) broke 2-day low(25596), RR=1:1.8"
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-18T09:35:54.510522",
+    "date": "2026-12-18",
+    "time": "09:35",
+    "strategy": "GAP",
+    "direction": "SELL",
+    "skip_reason": "adx_too_low",
+    "reason": "ADX 13.3 < 22",
+    "conditions": {
+      "adx": 13.3,
+      "entry_price": 25558.35,
+      "sl": 25590.61,
+      "target": 25461.57,
+      "rr": 3.0,
+      "signal_reason": "GAP SELL 1H: Gap+0.18% broke below 1st candle. SL=25590.61 Tgt=25461.57 RR=1:3"
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-18T09:35:54.535249",
+    "date": "2026-12-18",
+    "time": "09:35",
+    "strategy": "ORB",
+    "direction": "SELL",
+    "skip_reason": "adx_too_low",
+    "reason": "ADX 13.3 < 22",
+    "conditions": {
+      "adx": 13.3,
+      "entry_price": 25558.35,
+      "sl": 25716.7,
+      "target": 24924.95,
+      "rr": 4.0,
+      "signal_reason": "ORB SELL: Break below opening range low(25559), SL at range high"
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-18T10:38:07.466614",
+    "date": "2026-12-18",
+    "time": "10:38",
+    "strategy": "15MIN",
+    "direction": "BUY",
+    "skip_reason": "adx_too_low",
+    "reason": "ADX 20.2 < 22",
+    "conditions": {
+      "adx": 20.2,
+      "entry_price": 25675.4,
+      "sl": 25648.24,
+      "target": 25753.91,
+      "rr": 2.89,
+      "signal_reason": "15MIN BUY: Price(25675) > EMA50(25664), Target=EMA200(25754), RR=1:2.89"
     },
     "mode": "live"
   }
