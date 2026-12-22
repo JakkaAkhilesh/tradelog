@@ -1,17 +1,5 @@
 [
   {
-    "datetime": "2026-07-10T14:09:01.615965",
-    "date": "2026-07-10",
-    "time": "14:09",
-    "strategy": "GAP",
-    "direction": "SELL",
-    "reason": "ADX 14.0 < 22",
-    "conditions": {
-      "adx": 14.0
-    },
-    "mode": "live"
-  },
-  {
     "datetime": "2026-07-10T14:10:25.051152",
     "date": "2026-07-10",
     "time": "14:10",
@@ -3353,6 +3341,31 @@
       "target": 25753.91,
       "rr": 2.89,
       "signal_reason": "15MIN BUY: Price(25675) > EMA50(25664), Target=EMA200(25754), RR=1:2.89"
+    },
+    "mode": "live"
+  },
+  {
+    "datetime": "2026-12-22T09:36:50.334902",
+    "date": "2026-12-22",
+    "time": "09:36",
+    "strategy": "DBY",
+    "direction": "SELL",
+    "skip_reason": "learned_filter",
+    "reason": "Learned filter: No trading on Tuesdays (historical WR too low \u2014 added by pattern analysis)",
+    "conditions": {
+      "signal": true,
+      "direction": "SELL",
+      "entry_price": 25434.05,
+      "sl": 25568.39,
+      "target": 25192.24,
+      "rr": 1.8,
+      "reason": "DBY SELL: Price(25434) broke 2-day low(25554), RR=1:1.8",
+      "conditions": {
+        "price": 25434.05,
+        "prev2_high": 25808.1,
+        "prev2_low": 25553.7,
+        "is_definitive": "True"
+      }
     },
     "mode": "live"
   }
