@@ -3,16 +3,8 @@
   "starting_capital": 50000,
   "total_pnl": -15783.4,
   "last_saved_date": "2026-12-28",
-  "last_saved_time": "10:13:28",
+  "last_saved_time": "15:25:34",
   "history": [
-    {
-      "date": "2026-11-09",
-      "time": "10:04:01",
-      "capital": 36495.0,
-      "today_change": 0.0,
-      "total_pnl": -13505.0,
-      "reason": "morning_zerodha_sync"
-    },
     {
       "date": "2026-11-09",
       "time": "15:25:14",
@@ -724,6 +716,14 @@
       "today_change": 0.0,
       "total_pnl": -15783.4,
       "reason": "morning_zerodha_sync"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:25:34",
+      "capital": 34216.6,
+      "today_change": 0.0,
+      "total_pnl": -15783.4,
+      "reason": "end_of_day"
     }
   ]
 }
