@@ -3,16 +3,8 @@
   "starting_capital": 50000,
   "total_pnl": -31657.95,
   "last_saved_date": "2026-12-29",
-  "last_saved_time": "09:27:17",
+  "last_saved_time": "15:25:54",
   "history": [
-    {
-      "date": "2026-11-11",
-      "time": "09:52:55",
-      "capital": 35656.5,
-      "today_change": 0.0,
-      "total_pnl": -14343.5,
-      "reason": "breakeven"
-    },
     {
       "date": "2026-11-11",
       "time": "09:52:56",
@@ -724,6 +716,14 @@
       "today_change": 0.0,
       "total_pnl": -31657.95,
       "reason": "sl"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "15:25:54",
+      "capital": 18342.05,
+      "today_change": 0.0,
+      "total_pnl": -31657.95,
+      "reason": "end_of_day"
     }
   ]
 }
