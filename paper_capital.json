@@ -1,26 +1,10 @@
 {
-  "current_capital": 18342.05,
+  "current_capital": 28395.3,
   "starting_capital": 50000,
-  "total_pnl": -31657.95,
-  "last_saved_date": "2026-12-29",
-  "last_saved_time": "15:25:54",
+  "total_pnl": -21604.7,
+  "last_saved_date": "2027-01-01",
+  "last_saved_time": "15:25:25",
   "history": [
-    {
-      "date": "2026-11-11",
-      "time": "09:52:56",
-      "capital": 35663.0,
-      "today_change": 0.0,
-      "total_pnl": -14337.0,
-      "reason": "breakeven_corrected"
-    },
-    {
-      "date": "2026-11-11",
-      "time": "09:53:07",
-      "capital": 34723.75,
-      "today_change": 0.0,
-      "total_pnl": -15276.25,
-      "reason": "sl"
-    },
     {
       "date": "2026-11-11",
       "time": "15:25:26",
@@ -723,6 +707,22 @@
       "capital": 18342.05,
       "today_change": 0.0,
       "total_pnl": -31657.95,
+      "reason": "end_of_day"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:54:24",
+      "capital": 28395.3,
+      "today_change": 0.0,
+      "total_pnl": -21604.7,
+      "reason": "morning_zerodha_sync"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:25:25",
+      "capital": 28395.3,
+      "today_change": 0.0,
+      "total_pnl": -21604.7,
       "reason": "end_of_day"
     }
   ]
